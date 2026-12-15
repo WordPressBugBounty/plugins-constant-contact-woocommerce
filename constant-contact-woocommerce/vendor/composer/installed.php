@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'webdevstudios/constant-contact-woocommerce',
-        'pretty_version' => '1.0.0+no-version-set',
-        'version' => '1.0.0.0',
-        'reference' => null,
+        'pretty_version' => '2.4.4',
+        'version' => '2.4.4.0',
+        'reference' => '31dfd7da3a25b4a9998d34eab1fe25f753438a86',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'webdevstudios/constant-contact-woocommerce' => array(
-            'pretty_version' => '1.0.0+no-version-set',
-            'version' => '1.0.0.0',
-            'reference' => null,
+            'pretty_version' => '2.4.4',
+            'version' => '2.4.4.0',
+            'reference' => '31dfd7da3a25b4a9998d34eab1fe25f753438a86',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

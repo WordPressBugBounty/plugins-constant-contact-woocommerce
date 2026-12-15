@@ -21,6 +21,7 @@ use WebDevStudios\CCForWoo\View\ViewRegistrar;
 use WebDevStudios\CCForWoo\View\Admin\Notice;
 use WebDevStudios\CCForWoo\View\Admin\NoticeMessage;
 use WebDevStudios\CCForWoo\Meta\ConnectionStatus;
+use WebDevStudios\CCForWoo\Meta\OptInMetaMigration;
 use WebDevStudios\CCForWoo\Api\KeyManager;
 use WebDevStudios\CCForWoo\WebHook\Disconnect;
 use WebDevStudios\CCForWoo\View\Admin\MenuItem;
@@ -51,7 +52,7 @@ final class Plugin extends ServiceRegistrar {
 	 * @since 1.0.0
 	 * @var string
 	 */
-	const PLUGIN_VERSION = '2.4.3';
+	const PLUGIN_VERSION = '2.4.4';
 
 	/**
 	 * Whether the plugin is currently active.
@@ -85,6 +86,7 @@ final class Plugin extends ServiceRegistrar {
 		CheckoutRecovery::class,
 		RestRegistrar::class,
 		DisconnectSettings::class,
+		OptInMetaMigration::class,
 	];
 
 	/**

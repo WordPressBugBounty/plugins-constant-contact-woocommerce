@@ -1,0 +1,6 @@
+/**
+ * Extracted from PHP core.
+ *
+ * @link https://github.com/php/php-src/blob/master/ext/filter/logical_filters.c
+ * @licence https://github.com/php/php-src/blob/master/LICENSE
+ */
